@@ -1,0 +1,84 @@
+.mac-block {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.mac-header-row {
+    display: flex;
+    align-items: center;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+}
+
+.mac-header {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.7rem 1rem;
+    background: none;
+    border: none;
+    color: var(--text);
+    font-family: var(--font-ui);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background var(--transition);
+}
+
+.mac-header:hover {
+    background: var(--border);
+}
+
+.mac-chevron {
+    color: var(--accent);
+    font-size: 0.8rem;
+    width: 12px;
+}
+
+.mac-month-name {
+    font-weight: 600;
+}
+
+.mac-meta {
+    font-size: 0.75rem;
+    color: var(--muted);
+}
+
+.mac-balance {
+    margin-left: auto;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.mac-balance.pos {
+    color: var(--accent);
+}
+
+.mac-balance.neg {
+    color: var(--danger);
+}
+
+.mac-insight-btn {
+    font-size: 0.72rem;
+    padding: 0.25rem 0.75rem;
+    margin-right: 0.75rem;
+    border-radius: 99px;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    background: transparent;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: color var(--transition), border-color var(--transition);
+}
+
+.mac-insight-btn:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.mac-content {
+    padding: 1rem;
+}

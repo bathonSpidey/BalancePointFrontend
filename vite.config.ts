@@ -8,6 +8,7 @@ export default defineConfig({
     proxy: {
       "/plans": "http://localhost:8000",
       "/upload": "http://localhost:8000",
+      "/accounts": "http://localhost:8000",
     },
   },
 })

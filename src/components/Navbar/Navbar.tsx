@@ -21,6 +21,12 @@ export default function Navbar() {
           >
             Savings Plans
           </Link>
+          <Link
+            to="/accounts"
+            className={pathname === "/accounts" ? "active" : ""}
+          >
+            Accounts
+          </Link>
         </div>
         <button className="btn-upload" onClick={() => setUploadOpen(true)}>
           + Upload Statement

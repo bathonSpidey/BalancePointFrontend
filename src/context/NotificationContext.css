@@ -1,0 +1,80 @@
+.toast-container {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    z-index: 9999;
+}
+
+.toast {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius);
+    font-size: 0.875rem;
+    min-width: 260px;
+    max-width: 360px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    animation: slideInRight 200ms ease;
+    box-shadow: 0 4px 24px #00000044;
+}
+
+.toast-success {
+    border-color: var(--accent);
+}
+
+.toast-error {
+    border-color: var(--danger);
+}
+
+.toast-loading {
+    border-color: var(--border);
+}
+
+.toast-icon {
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.toast-success .toast-icon {
+    color: var(--accent);
+}
+
+.toast-error .toast-icon {
+    color: var(--danger);
+}
+
+.toast-loading .toast-icon {
+    color: var(--muted);
+    display: inline-block;
+    animation: spin 1s linear infinite;
+}
+
+.toast-message {
+    flex: 1;
+    color: var(--text);
+}
+
+.toast-close {
+    background: none;
+    border: none;
+    color: var(--muted);
+    font-size: 0.75rem;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: color var(--transition);
+}
+
+.toast-close:hover {
+    color: var(--text);
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

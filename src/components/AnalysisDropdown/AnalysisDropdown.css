@@ -1,0 +1,53 @@
+.analysis-wrapper {
+    position: relative;
+}
+
+.analysis-dropdown {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    min-width: 200px;
+    z-index: 50;
+    overflow: hidden;
+    animation: slideUp 150ms ease;
+}
+
+.analysis-dropdown-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    padding: 0.6rem 1rem 0.4rem;
+}
+
+.analysis-dropdown-item {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 0.65rem 1rem;
+    background: none;
+    border: none;
+    border-top: 1px solid var(--border);
+    color: var(--text);
+    text-align: left;
+    cursor: pointer;
+    transition: background var(--transition);
+}
+
+.analysis-dropdown-item:hover {
+    background: var(--border);
+}
+
+.analysis-dropdown-period {
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.analysis-dropdown-desc {
+    font-size: 0.75rem;
+    color: var(--muted);
+}

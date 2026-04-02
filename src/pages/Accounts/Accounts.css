@@ -1,0 +1,174 @@
+.ac-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+}
+
+.ac-header {
+    margin-bottom: 2rem;
+}
+
+.ac-header h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.ac-topline {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.ac-subtitle {
+    color: var(--muted);
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+.ac-muted {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
+
+.ac-error {
+    background: #ff4d6d18;
+    border: 1px solid var(--danger);
+    color: var(--danger);
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius);
+    margin-bottom: 1.5rem;
+    font-size: 0.875rem;
+}
+
+/* Tree */
+.ac-tree {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ac-year-block {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.ac-year-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.9rem 1.25rem;
+    background: var(--surface);
+    border: none;
+    color: var(--text);
+    font-family: var(--font-ui);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background var(--transition);
+}
+
+.ac-year-header:hover {
+    background: var(--border);
+}
+
+.ac-year-count {
+    margin-left: auto;
+    font-size: 0.75rem;
+    color: var(--muted);
+    font-family: var(--font-mono);
+}
+
+.ac-chevron {
+    color: var(--accent);
+    font-size: 0.8rem;
+    width: 12px;
+}
+
+.ac-months {
+    padding: 0.5rem 1rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+
+.ac-month-balance.pos {
+    color: var(--accent);
+}
+
+.ac-month-balance.neg {
+    color: var(--danger);
+}
+
+/* Account cards */
+.ac-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.ac-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+    cursor: pointer;
+    transition: border-color var(--transition);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.ac-card:hover {
+    border-color: var(--accent);
+}
+
+.ac-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.ac-card-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.ac-card-type {
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin-top: 0.15rem;
+}
+
+.ac-card-balance {
+    font-family: var(--font-mono);
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.ac-card-balance.pos {
+    color: var(--accent);
+}
+
+.ac-card-balance.neg {
+    color: var(--danger);
+}
+
+.ac-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.78rem;
+    color: var(--muted);
+}
+
+.ac-view-link {
+    color: var(--accent);
+    font-size: 0.78rem;
+}
