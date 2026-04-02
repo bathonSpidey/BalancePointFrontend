@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0b0f1a;
+  --surface: #111827;
+  --border: #1e2d40;
+  --accent: #00e5a0;
+  --accent-dim: #00e5a020;
+  --danger: #ff4d6d;
+  --text: #e8edf5;
+  --muted: #6b7a99;
+  --font-ui: 'Syne', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+  --radius: 10px;
+  --transition: 180ms ease;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-ui);
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-ui);
+}
+
+input,
+select {
+  font-family: var(--font-ui);
+}
+
+.main-content {
+  padding-bottom: 4rem;
+}
